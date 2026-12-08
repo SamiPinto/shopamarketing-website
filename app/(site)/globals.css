@@ -5787,6 +5787,46 @@ p.wds-culprit__body {
 .blog-details-body h5.wp-block-heading,
 .blog-details-body h6.wp-block-heading { font-size: 17px; }
 
+/* WordPress table blocks — WP's block-library CSS isn't loaded here, so without
+   this the cells have no borders or padding and read as loose text. Authors use
+   the first row as the header (no <thead>), so it gets header styling too. */
+.blog-details-body .wp-block-table {
+  margin: 28px 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.blog-details-body .wp-block-table table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.5;
+  background: #fff;
+}
+.blog-details-body .wp-block-table td,
+.blog-details-body .wp-block-table th {
+  border: 1px solid #e4def9;
+  padding: 12px 16px;
+  text-align: left;
+  vertical-align: top;
+  word-break: normal;
+}
+.blog-details-body .wp-block-table thead th,
+.blog-details-body .wp-block-table thead td,
+.blog-details-body .wp-block-table table:not(:has(thead)) tbody tr:first-child td {
+  background: #663dff;
+  border-color: #663dff;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+}
+.blog-details-body .wp-block-table tbody tr:nth-child(even) td { background: #f8f6ff; }
+.blog-details-body .wp-block-table figcaption {
+  font-size: 13px;
+  color: #6f6a85;
+  margin-top: 8px;
+}
+
 /* ── Mobile menu — brand atmosphere ── */
 .mm-bg {
   background:
