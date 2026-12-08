@@ -443,7 +443,7 @@ export default function WebsiteDesignPage() {
           </div>
           <div className="wds-reviews-wall">
             {testimonials.map((t, i) => (
-              <div key={i} className="wds-review-holder wow wds-unfold-in" data-wow-delay={`${i * 0.12}s`} data-wow-duration="0.8s">
+              <div key={i} className="wds-review-holder wow wds-unfold-in" data-wow-delay={`${(i % 3) * 0.12}s`} data-wow-duration="0.8s">
                 <figure className="wds-review-card">
                   <span className="wds-review-card__mark" aria-hidden="true">&ldquo;</span>
                   <blockquote className="wds-review-card__quote">{t.quote}</blockquote>

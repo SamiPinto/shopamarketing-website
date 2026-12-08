@@ -5776,6 +5776,17 @@ p.wds-culprit__body {
   }
 }
 
+/* WordPress post headings — the theme's global h2 is 55px, far too big inside an article */
+.blog-details-body .wp-block-heading {
+  line-height: 1.3;
+  margin: 32px 0 14px;
+}
+.blog-details-body h2.wp-block-heading { font-size: clamp(22px, 2.2vw, 30px); }
+.blog-details-body h3.wp-block-heading { font-size: clamp(19px, 1.8vw, 24px); }
+.blog-details-body h4.wp-block-heading { font-size: clamp(17px, 1.5vw, 20px); }
+.blog-details-body h5.wp-block-heading,
+.blog-details-body h6.wp-block-heading { font-size: 17px; }
+
 /* ── Mobile menu — brand atmosphere ── */
 .mm-bg {
   background:

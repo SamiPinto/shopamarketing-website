@@ -121,11 +121,6 @@ export default async function BlogPostPage({ params }: { params: { slug: string 
                   <span className="author chy-para-1"><i className="flaticon-calendar"></i>{formatDate(post.date)}</span>
                 </div>
 
-                <h2
-                  className="chy-heading-1 title chy-split-in-right chy-split-text"
-                  dangerouslySetInnerHTML={{ __html: post.title.rendered }}
-                />
-
                 {/* WordPress post content */}
                 <div
                   className="chy-para-1 blog-details-body"

@@ -169,9 +169,9 @@ export default function BlogSearch({ initialPosts, totalPages, currentPage, acti
           {posts.map((post) => (
             <div key={post.id} className="col-xl-6 col-lg-12 col-md-6">
               <div className="chy-blog-1-item">
-                <div className="main-img img-cover">
+                <a href={`/blog/${post.slug}`} className="main-img img-cover" style={{ display: 'block' }}>
                   <img src={featuredImage(post)} alt={stripHtml(post.title.rendered)} />
-                </div>
+                </a>
                 <span className="chy-para-1 date">{formatDate(post.date)}</span>
                 <h4 className="chy-heading-1 title">
                   <a href={`/blog/${post.slug}`}
