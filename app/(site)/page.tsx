@@ -225,15 +225,15 @@ export default async function HomePage() {
 
               <div className="chy-trusted-1-item">
                 <h3 className="chy-trusted-1-title chy-heading-1">
-                  The Numbers Behind the Marketing.
+                  Good work adds up
                 </h3>
               </div>
 
               <div className="chy-trusted-1-item">
                 <div className="chy-trusted-1-progress">
-                  <h4 className="chy-heading-1 title">Businesses Supported</h4>
+                  <h4 className="chy-heading-1 title">Businesses we&rsquo;ve worked with</h4>
                   <span className="line"></span>
-                  <h3 className="chy-heading-1 number">1,500+</h3>
+                  <h3 className="chy-heading-1 number">5,102</h3>
                 </div>
               </div>
 
@@ -259,15 +259,15 @@ export default async function HomePage() {
                     <i className="fa-solid fa-star star-5"></i>
                   </div>
                   <span className="line"></span>
-                  <h4 className="chy-heading-1 text">{googleRating.count} Verified Reviews</h4>
+                  <h4 className="chy-heading-1 text">{googleRating.count}+ Google reviews</h4>
                 </div>
               </div>
 
               <div className="chy-trusted-1-item">
                 <div className="chy-trusted-1-progress">
-                  <h4 className="chy-heading-1 title">Campaigns Managed</h4>
+                  <h4 className="chy-heading-1 title">Campaigns managed</h4>
                   <span className="line"></span>
-                  <h3 className="chy-heading-1 number">5,000+</h3>
+                  <h3 className="chy-heading-1 number">11,113</h3>
                 </div>
               </div>
 

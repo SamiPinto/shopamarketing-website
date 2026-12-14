@@ -2225,29 +2225,6 @@ html {
   margin-bottom: 32px;
 }
 
-/* Google badge */
-.contact-hero__badge {
-  display: inline-flex;
-  flex-direction: column;
-  margin-bottom: 44px;
-}
-.contact-hero__google-label {
-  color: #444 !important;
-}
-.contact-hero__badge .animated-stars i {
-  color: #f6a623;
-  font-size: 18px;
-  margin-right: 3px;
-}
-.contact-hero__rating {
-  display: block;
-  font-size: 13px;
-  font-weight: 600;
-  color: #333;
-  margin-top: 5px;
-  font-family: 'Montserrat', sans-serif;
-}
-
 /* Stats strip */
 .contact-hero__stats {
   display: flex;
@@ -2256,6 +2233,28 @@ html {
   padding-top: 36px;
   border-top: 1px solid rgba(0, 0, 0, 0.15);
   gap: 0;
+}
+.contact-hero__stats-heading {
+  flex: 0 0 100%;
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 700;
+  color: #141515;
+  margin: 0 0 22px;
+  font-family: 'Montserrat', sans-serif;
+  text-transform: none !important;
+}
+.contact-hero__stat-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.contact-hero__stat-rating .animated-stars {
+  white-space: nowrap;
+}
+.contact-hero__stat-rating .animated-stars i {
+  color: #f6a623;
+  font-size: 18px;
+  margin-right: 3px;
 }
 .contact-hero__stats--animate {
   animation: fadeInUp 0.8s ease 0.5s both;
@@ -2285,6 +2284,14 @@ html {
   background: rgba(0, 0, 0, 0.2);
   margin: 0 36px;
   flex-shrink: 0;
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .contact-hero__stat-divider { margin: 0 14px; }
+  .contact-hero__stat-num { font-size: 26px; }
+  .contact-hero__stat-label { font-size: 11px; letter-spacing: 0; }
+  .contact-hero__stat-rating { gap: 5px; }
+  .contact-hero__stat-rating .animated-stars i { font-size: 13px; margin-right: 1px; }
 }
 
 /* ── Contact panel section ───────────────────────────── */
@@ -2480,6 +2487,21 @@ html {
     align-items: center;
     gap: 0;
     padding-top: 24px;
+  }
+  .contact-hero__stats-heading {
+    grid-column: 1 / -1;
+    margin-bottom: 18px;
+  }
+  .contact-hero__stat {
+    align-self: start;
+  }
+  .contact-hero__stat-rating {
+    flex-wrap: wrap;
+    gap: 4px 6px;
+  }
+  .contact-hero__stat-rating .animated-stars i {
+    font-size: 12px;
+    margin-right: 2px;
   }
   .contact-hero__stat-num {
     font-size: clamp(20px, 5.5vw, 26px);
