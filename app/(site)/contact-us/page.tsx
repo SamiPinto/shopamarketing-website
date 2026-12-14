@@ -56,12 +56,12 @@ export default async function ContactUsPage() {
             <div className="contact-hero__stats contact-hero__stats--animate">
               <h2 className="contact-hero__stats-heading">Good work adds up</h2>
               <div className="contact-hero__stat">
-                <span className="contact-hero__stat-num">5,102</span>
+                <span className="contact-hero__stat-num">5,102+</span>
                 <span className="contact-hero__stat-label">Businesses we&rsquo;ve worked with</span>
               </div>
               <div className="contact-hero__stat-divider" />
               <div className="contact-hero__stat">
-                <span className="contact-hero__stat-num">11,113</span>
+                <span className="contact-hero__stat-num">11,113+</span>
                 <span className="contact-hero__stat-label">Campaigns managed</span>
               </div>
               <div className="contact-hero__stat-divider" />

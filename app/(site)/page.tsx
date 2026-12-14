@@ -233,7 +233,7 @@ export default async function HomePage() {
                 <div className="chy-trusted-1-progress">
                   <h4 className="chy-heading-1 title">Businesses we&rsquo;ve worked with</h4>
                   <span className="line"></span>
-                  <h3 className="chy-heading-1 number">5,102</h3>
+                  <h3 className="chy-heading-1 number">5,102+</h3>
                 </div>
               </div>
 
@@ -267,7 +267,7 @@ export default async function HomePage() {
                 <div className="chy-trusted-1-progress">
                   <h4 className="chy-heading-1 title">Campaigns managed</h4>
                   <span className="line"></span>
-                  <h3 className="chy-heading-1 number">11,113</h3>
+                  <h3 className="chy-heading-1 number">11,113+</h3>
                 </div>
               </div>
 
