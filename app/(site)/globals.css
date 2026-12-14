@@ -1992,6 +1992,14 @@ html {
   pointer-events: none;
 }
 
+.chy-trusted-1-wrap .chy-trusted-1-item:first-child {
+  align-self: center;
+}
+.chy-trusted-1-wrap .chy-trusted-1-item:first-child .chy-trusted-1-title {
+  margin: 0;
+  padding: 0;
+}
+
 /* Heading — gradient text matching site theme */
 .chy-trusted-1-wrap .chy-trusted-1-title {
   background: linear-gradient(135deg, #663dff 0%, #aa00ff 100%) !important;
