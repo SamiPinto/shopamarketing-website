@@ -2149,6 +2149,12 @@ html {
   letter-spacing: -0.01em;
 }
 
+@media (max-width: 374px), (min-width: 576px) and (max-width: 767px), (min-width: 992px) and (max-width: 1299px) {
+  .chy-trusted-1-wrap .chy-trusted-1-reating { padding: 25px 20px; }
+  .chy-trusted-1-wrap .chy-trusted-1-reating .animated-stars { gap: 3px; font-size: 14px; }
+  .chy-trusted-1-wrap .chy-trusted-1-reating .rating-value { font-size: 24px; }
+}
+
 /* Animation only fires once the section is in view */
 .animated-stars.in-view i {
   animation: star-popin 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
