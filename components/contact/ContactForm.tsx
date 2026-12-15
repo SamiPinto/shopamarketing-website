@@ -3,6 +3,7 @@
 import { useState, FormEvent } from 'react';
 import { TOP_COUNTRIES, REST_COUNTRIES, ALL_COUNTRIES, flagEmoji, validateNationalNumber } from './countries';
 import { trackLead, trackFormStep } from '@/lib/tracking';
+import { sendToLeadsInbox } from '@/lib/leadsInbox';
 
 const SERVICE_OPTIONS = [
   { label: 'Done For You', icon: 'flaticon-team' },
@@ -149,6 +150,15 @@ export default function ContactForm() {
             { email: email.trim(), phone: e164, fullName, countryCode: phoneCountry },
             { services, goal, timeline, budget }
           );
+          sendToLeadsInbox({
+            formName: 'Contact form',
+            name: fullName.trim(), email: email.trim(), phone: `${dialCode} ${phone}`.trim(), message: message.trim(),
+            fields: {
+              Services: services, Goal: goal, Timeline: timeline, Budget: budget,
+              'Business name': businessName.trim(), Website: website.trim(),
+              'SMS marketing consent': consent1, 'SMS updates consent': consent2,
+            },
+          });
         }
       } else setSendError(true);
     } catch {

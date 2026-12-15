@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Urbanist } from "next/font/google";
 import localFont from "next/font/local";
 import { TrackingHead, TrackingNoscript } from "@/components/landing/Tracking";
+import { LeadsInboxScript } from "@/components/LeadsInboxScript";
 
 const urbanist = Urbanist({ variable: "--font-urbanist", subsets: ["latin"] });
 const geistMono = localFont({ src: "../fonts/GeistMonoVF.woff", variable: "--font-geist-mono", weight: "100 900" });
@@ -25,6 +26,7 @@ export default function OohLandingLayout({ children }: { children: React.ReactNo
       <body>
         <TrackingNoscript />
         <TrackingHead />
+        <LeadsInboxScript />
         {children}
       </body>
     </html>

@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { AnimatePresence, m } from 'framer-motion'
 import { CONTACT, FORM_ENDPOINT, THANK_YOU, ease, track } from './config'
+import { sendToLeadsInbox } from '@/lib/leadsInbox'
 import { Arrow, Back, Lock } from './icons'
 import { useCountTo } from './hooks'
 
@@ -117,6 +118,16 @@ export default function LeakForm({ step, setStep, onSite, formRef }) {
     try {
       if (FORM_ENDPOINT) await fetch(FORM_ENDPOINT, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
     } catch { /* still redirect — errors belong in the handler's logs */ }
+    if (!payload.hp && payload.elapsed_ms >= 3000) {
+      sendToLeadsInbox({
+        formName: 'Website enquiry',
+        name: payload.full_name, email: payload.email, phone: payload.phone,
+        fields: {
+          'Business name': payload.business_name, Website: payload.website, 'No website yet': payload.no_website,
+          Timing: payload.when, 'Leak calculator': payload.calc, 'Speed score': payload.speed_score,
+        },
+      })
+    }
     try { sessionStorage.setItem('shopa_fn', f.name.trim().split(' ')[0]) } catch {}
     location.href = THANK_YOU
   }

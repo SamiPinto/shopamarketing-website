@@ -3,6 +3,7 @@ import Icon from './Icon.jsx'
 import { LEAD_ENDPOINT, PHONE, PHONE_HREF, THANK_YOU } from '../site.js'
 import { track } from '../track.js'
 import { trackLead } from '../lib/meta.js'
+import { sendToLeadsInbox } from '@/lib/leadsInbox'
 
 const BUDGETS = ['$1,000 – $2,500', '$2,500 – $5,000', '$5,000+', 'Not sure yet']
 const ATTRIBUTION = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid']
@@ -99,6 +100,11 @@ export default function LeadForm() {
     if (!isSpam) {
       track('form_submit', { budget: values.budget })
       trackLead({ email: values.email.trim(), phone: values.phone, fullName: values.name.trim() }, { budget: values.budget })
+      sendToLeadsInbox({
+        formName: 'SEO enquiry',
+        name: values.name.trim(), email: values.email.trim(), phone: values.phone,
+        fields: { Website: values.website, Budget: values.budget },
+      })
     }
     try {
       sessionStorage.setItem('shopa_fn', values.name.trim().split(' ')[0])

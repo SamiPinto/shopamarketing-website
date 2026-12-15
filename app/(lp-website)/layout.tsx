@@ -3,6 +3,7 @@ import "@fontsource-variable/urbanist";
 import "@/components/landing/website/global.css";
 import "@/components/landing/website/v3.css";
 import { TrackingHead, TrackingNoscript } from "@/components/landing/Tracking";
+import { LeadsInboxScript } from "@/components/LeadsInboxScript";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://shopamarketing.com.au"),
@@ -21,6 +22,7 @@ export default function WebsiteLandingLayout({ children }: { children: React.Rea
       <body>
         <TrackingNoscript />
         <TrackingHead />
+        <LeadsInboxScript />
         <div id="root">{children}</div>
       </body>
     </html>

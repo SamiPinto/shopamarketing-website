@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { Bow } from "./Festive";
 import { useLead } from "./LeadProvider";
 import { LEAD_ENDPOINT, PLACES, THANK_YOU, fbq, track } from "./site";
+import { sendToLeadsInbox } from "@/lib/leadsInbox";
 
 type Errors = Partial<Record<"postcode" | "business" | "name" | "phone" | "email" | "consent", string>>;
 
@@ -100,6 +101,16 @@ export function LeadForm() {
         if (!res.ok) throw new Error(String(res.status));
       }
       track("form_submit", { postcode: payload.postcode, place });
+      if (payload.elapsed_ms >= 3000) {
+        sendToLeadsInbox({
+          formName: "OOH advertising enquiry",
+          name: payload.full_name, email: payload.email, phone: payload.phone,
+          fields: {
+            "Business name": payload.business_name, Postcode: payload.postcode, Locations: payload.locations,
+            "24-month campaign terms accepted": payload.consent_24_month,
+          },
+        });
+      }
       try {
         sessionStorage.setItem("shopa_fn", name.trim().split(" ")[0]);
         sessionStorage.setItem("shopa_postcode", payload.postcode);

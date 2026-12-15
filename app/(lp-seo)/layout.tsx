@@ -3,6 +3,7 @@ import "@fontsource-variable/montserrat/wght.css";
 import "@fontsource-variable/urbanist/wght.css";
 import "@/components/landing/seo/styles.css";
 import { TrackingHead, TrackingNoscript } from "@/components/landing/Tracking";
+import { LeadsInboxScript } from "@/components/LeadsInboxScript";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://shopamarketing.com.au"),
@@ -20,6 +21,7 @@ export default function SeoLandingLayout({ children }: { children: React.ReactNo
       <body>
         <TrackingNoscript />
         <TrackingHead />
+        <LeadsInboxScript />
         <div id="root">{children}</div>
       </body>
     </html>

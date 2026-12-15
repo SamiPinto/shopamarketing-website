@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
+import { LeadsInboxScript } from "@/components/LeadsInboxScript";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -131,6 +132,7 @@ document.head.appendChild(o)}initApollo();`}
         <Footer />
         <ScrollToTop />
         <ContactClickTracker />
+        <LeadsInboxScript />
       </body>
     </html>
   );
