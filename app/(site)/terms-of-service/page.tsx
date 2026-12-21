@@ -14,7 +14,7 @@ export default function TermsOfServicePage() {
       title: 'Acceptance of These Terms',
       body: (
         <>
-          <p>This website is owned and operated by Shopa Marketing Pty Ltd. By accessing or using this website, you agree to be bound by these Terms of Service. If you do not agree with any part of these terms, please do not use the website.</p>
+          <p>This website is owned and operated by Shopa Marketing LLC. By accessing or using this website, you agree to be bound by these Terms of Service. If you do not agree with any part of these terms, please do not use the website.</p>
           <p>You must be at least 18 years of age to use this website and to engage our services.</p>
         </>
       ),
@@ -27,7 +27,7 @@ export default function TermsOfServicePage() {
           <p>You agree to use this website only for lawful purposes. When using the website, you must not:</p>
           <ul>
             <li>Engage in any fraudulent, misleading or unlawful activity;</li>
-            <li>Infringe the intellectual property rights of Shopa Marketing Pty Ltd or any third party;</li>
+            <li>Infringe the intellectual property rights of Shopa Marketing LLC or any third party;</li>
             <li>Interfere with or disrupt the operation of the website, its servers or its networks.</li>
           </ul>
         </>
@@ -38,7 +38,7 @@ export default function TermsOfServicePage() {
       title: 'Our Services',
       body: (
         <>
-          <p>Shopa Marketing Pty Ltd provides marketing services to businesses. The specific scope, deliverables and terms of any services we provide to you are set out in a separate agreement between you and Shopa Marketing Pty Ltd.</p>
+          <p>Shopa Marketing LLC provides marketing services to businesses. The specific scope, deliverables and terms of any services we provide to you are set out in a separate agreement between you and Shopa Marketing LLC.</p>
           <p>The content on this website is provided for general information purposes only and does not constitute professional advice. You should not rely on it as a substitute for advice tailored to your circumstances.</p>
         </>
       ),
@@ -48,7 +48,7 @@ export default function TermsOfServicePage() {
       title: 'No Guarantee of Outcomes',
       body: (
         <>
-          <p>While we work hard to deliver strong results for every client, Shopa Marketing Pty Ltd makes no guarantee of specific marketing outcomes, results, enquiry volumes, sales, or return on investment.</p>
+          <p>While we work hard to deliver strong results for every client, Shopa Marketing LLC makes no guarantee of specific marketing outcomes, results, enquiry volumes, sales, or return on investment.</p>
           <p>Marketing performance is affected by factors outside our control, including market conditions, competition, seasonality, platform changes and the nature of your business and offer.</p>
         </>
       ),
@@ -68,7 +68,7 @@ export default function TermsOfServicePage() {
       title: 'Intellectual Property',
       body: (
         <>
-          <p>All content on this website — including text, graphics, logos, images and design — is the property of Shopa Marketing Pty Ltd or its licensors and is protected by intellectual property laws.</p>
+          <p>All content on this website — including text, graphics, logos, images and design — is the property of Shopa Marketing LLC or its licensors and is protected by intellectual property laws.</p>
           <p>You may not reproduce, distribute or use any content from this website for commercial purposes without our prior written consent. You may share links to the website for non-commercial purposes.</p>
         </>
       ),
@@ -78,7 +78,7 @@ export default function TermsOfServicePage() {
       title: 'Limitation of Liability',
       body: (
         <>
-          <p>To the maximum extent permitted by law, Shopa Marketing Pty Ltd is not liable for any loss or damage arising from your use of, or reliance on, this website or our services.</p>
+          <p>To the maximum extent permitted by law, Shopa Marketing LLC is not liable for any loss or damage arising from your use of, or reliance on, this website or our services.</p>
           <p>Nothing in these terms excludes, restricts or modifies any consumer guarantees, rights or remedies you may have under the Australian Consumer Law that cannot lawfully be excluded.</p>
         </>
       ),
@@ -113,7 +113,7 @@ export default function TermsOfServicePage() {
         <span className="wds-legal-hero__ghost" aria-hidden="true">Terms</span>
         <div className="container chy-container-1">
           <h1 className="chy-title-1 wds-legal-hero__title wow fadeInLeft">Terms of Service</h1>
-          <span className="wds-legal-hero__meta wow fadeInUp">Shopa Marketing Pty Ltd</span>
+          <span className="wds-legal-hero__meta wow fadeInUp">Shopa Marketing LLC</span>
         </div>
       </section>
 
